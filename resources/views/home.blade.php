@@ -1,23 +1,25 @@
-<!DOCTYPE html> 
+@extends('layouts.app') 
 
-<html lang="vi"> 
+  
 
-<head> 
+@section('title', 'Tổng quan') 
 
-    <meta charset="UTF-8"> 
+  
 
-    <title>Tổng quan</title> 
+@section('content') 
 
-</head> 
+    <h1 class="page-title">Tổng quan</h1> 
 
-<body> 
+    <p class="page-subtitle">Hệ thống quản lý giảng viên - Khoa Công nghệ thông tin</p> 
 
-    <h1>Hệ thống quản lý giảng viên</h1> 
+  
 
-    <p>Nội dung này được trả về từ HomeController@index.</p> 
+    <div class="card-box"> 
 
-    <a href="{{ route('about') }}">Sang trang Giới thiệu</a> 
+        <h5>Chào mừng đến với Hệ thống quản lý giảng viên</h5> 
 
-</body> 
+        <p class="mb-0 text-secondary">Hệ thống giúp Khoa quản lý hồ sơ giảng viên theo tổ chuyên môn, bằng cấp và phân quyền xem thông tin theo vai trò.</p> 
 
-</html> 
+    </div> 
+
+@endsection 
