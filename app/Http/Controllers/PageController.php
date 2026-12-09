@@ -42,15 +42,15 @@ class PageController extends Controller
 
                 'ma_gv' => 'GV001', 
 
-                'ho_ten' => 'Trần Minh Đức', 
+                'ho_ten' => 'Đỗ Văn Uy', 
 
-                'email' => 'ductm@hactech.edu.vn', 
+                'email' => 'Uydv@hactech.edu.vn', 
 
                 'so_dien_thoai' => '0912345601', 
 
                 'don_vi' => 'Khoa Công nghệ thông tin', 
 
-                'bang_cap' => 'Tiến sĩ', 
+                'bang_cap' => 'Trưởng Khoa', 
 
             ], 
 
@@ -58,13 +58,13 @@ class PageController extends Controller
 
                 'ma_gv' => 'GV002', 
 
-                'ho_ten' => 'Lê Thị Thu Hà', 
+                'ho_ten' => 'Lê Thị Hòa', 
 
-                'email' => 'haltt@hactech.edu.vn', 
+                'email' => 'Hoalt@hactech.edu.vn', 
 
                 'so_dien_thoai' => '0912345602', 
 
-                'don_vi' => 'Tổ Kỹ thuật phần mềm', 
+                'don_vi' => 'Khoa Công nghệ thông tin', 
 
                 'bang_cap' => 'Thạc sĩ', 
 
@@ -74,15 +74,15 @@ class PageController extends Controller
 
                 'ma_gv' => 'GV003', 
 
-                'ho_ten' => 'Phạm Quốc Huy', 
+                'ho_ten' => 'Nguyễn Thị Ngọc Bích', 
 
-                'email' => 'huypq@hactech.edu.vn', 
+                'email' => 'Bichnt@hactech.edu.vn', 
 
                 'so_dien_thoai' => '0912345603', 
 
-                'don_vi' => 'Tổ Kỹ thuật phần mềm', 
+                'don_vi' => 'Khoa Công nghệ thông tin', 
 
-                'bang_cap' => 'Đại học', 
+                'bang_cap' => 'Tiến sĩ', 
 
             ], 
 
@@ -90,15 +90,15 @@ class PageController extends Controller
 
                 'ma_gv' => 'GV004', 
 
-                'ho_ten' => 'Đỗ Thị Lan Anh', 
+                'ho_ten' => 'Mai Tiến Đạt', 
 
-                'email' => 'anhdtl@hactech.edu.vn', 
+                'email' => 'Datmt@hactech.edu.vn', 
 
                 'so_dien_thoai' => '0912345604', 
 
-                'don_vi' => 'Tổ Kỹ thuật phần cứng máy tính', 
+                'don_vi' => 'Khoa Công nghệ thông tin', 
 
-                'bang_cap' => 'Thạc sĩ', 
+                'bang_cap' => 'Tiến sĩ', 
 
             ], 
 
@@ -106,17 +106,32 @@ class PageController extends Controller
 
                 'ma_gv' => 'GV005', 
 
-                'ho_ten' => 'Vũ Hoàng Nam', 
+                'ho_ten' => 'Nguyễn Thị Hải Yến', 
 
-                'email' => 'namvh@hactech.edu.vn', 
+                'email' => 'Yenn@hactech.edu.vn', 
 
                 'so_dien_thoai' => '0912345605', 
 
-                'don_vi' => 'Tổ Kỹ thuật đồ họa máy tính', 
+                'don_vi' => 'Khoa Công nghệ thông tin', 
 
-                'bang_cap' => 'Đại học', 
+                'bang_cap' => 'Thạc sĩ', 
 
             ], 
+                        [ 
+
+                'ma_gv' => 'SV001', 
+
+                'ho_ten' => 'Phạm Trung Đức', 
+
+                'email' => 'ducpt@hactech.edu.vn', 
+
+                'so_dien_thoai' => '09362746326', 
+
+                'don_vi' => 'Đệ Tử chân chuyền của trưởng khoa', 
+
+                'bang_cap' => 'Cao Đẳng', 
+
+            ],
 
         ]; 
 
