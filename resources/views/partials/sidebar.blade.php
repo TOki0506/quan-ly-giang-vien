@@ -8,6 +8,12 @@
 
         </a> 
 
+        <a class="nav-link {{ request()->routeIs('giangvien.mau') ? 'active' : '' }}" href="{{ route('giangvien.mau') }}"> 
+
+            <i class="bi bi-people"></i> Quản lý giảng viên 
+
+        </a> 
+
   
 
         <div class="menu-title"><i class="bi bi-gear"></i> Hệ thống</div> 
