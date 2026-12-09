@@ -2,7 +2,7 @@
 
     <a href="{{ route('home') }}" class="logo"> 
 
-        <img src="{{ asset('images/logo-hactecH3-logo-chinh-co-mau.png') }}" alt="HACTECH"> 
+        <img src="{{ asset('images/H3-logo-chinh-co-mau.png') }}" alt="HACTECH"> 
 
     </a> 
 
