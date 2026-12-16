@@ -58,17 +58,17 @@
 
                         <tr> 
 
-                            <td class="fw-semibold">{{ $giangVien['ma_gv'] }}</td> 
+                            <td class="fw-semibold">{{ $giangVien->ma_gv }}</td> 
 
-                            <td>{{ $giangVien['ho_ten'] }}</td> 
+                            <td>{{ $giangVien->ho_ten }}</td> 
 
-                            <td>{{ $giangVien['email'] }}</td> 
+                            <td>{{ $giangVien->email }}</td> 
 
-                            <td>{{ $giangVien['so_dien_thoai'] }}</td> 
+                            <td>{{ $giangVien->so_dien_thoai }}</td> 
 
-                            <td>{{ $giangVien['don_vi'] }}</td> 
+                            <td>{{ $giangVien->donVi->ten_don_vi }}</td> 
 
-                            <td>{{ $giangVien['bang_cap'] }}</td> 
+                            <td>{{ $giangVien->bangCap?->ten_bang_cap ?? 'Chưa cập nhật' }}</td> 
 
                         </tr> 
 

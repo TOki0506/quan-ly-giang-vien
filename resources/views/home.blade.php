@@ -10,11 +10,9 @@
 
     <h1 class="page-title">Tổng quan</h1> 
 
-    <p class="page-subtitle">Hệ thống quản lý giảng viên - {{ $tenKhoa }}</p> 
+    <p class="page-subtitle">Hệ thống quản lý giảng viên - Khoa Công nghệ thông tin</p> 
 
   
-
-    {{-- Thẻ thống kê: duyệt mảng kết hợp, $tieuDe là khóa, $soLuong là giá trị --}} 
 
     <div class="row g-3 mb-4"> 
 
@@ -38,24 +36,60 @@
 
   
 
-    <div class="card-box"> 
+    <div class="row g-3"> 
 
-        <h5 class="mb-3">Chức năng của hệ thống</h5> 
+        <div class="col-md-6"> 
 
-        @if (count($chucNang) > 0) 
+            <div class="card-box h-100"> 
 
-            <ul class="list-group"> 
+                <h6 class="fw-semibold mb-3">Giảng viên theo tổ chuyên môn</h6> 
 
-                @foreach ($chucNang as $index => $tenChucNang) 
+                <table class="table mb-0"> 
 
-                    <li class="list-group-item">{{ $index + 1 }}. {{ $tenChucNang }}</li> 
+                    @foreach ($theoTo as $to) 
 
-                @endforeach 
+                        <tr> 
 
-            </ul> 
+                            <td>{{ $to->ten_don_vi }}</td> 
 
-        @endif 
+                            <td class="text-end fw-semibold">{{ $to->giang_viens_count }}</td> 
+
+                        </tr> 
+
+                    @endforeach 
+
+                </table> 
+
+            </div> 
+
+        </div> 
+
+        <div class="col-md-6"> 
+
+            <div class="card-box h-100"> 
+
+                <h6 class="fw-semibold mb-3">Giảng viên theo bằng cấp</h6> 
+
+                <table class="table mb-0"> 
+
+                    @foreach ($theoBangCap as $bangCap) 
+
+                        <tr> 
+
+                            <td>{{ $bangCap->ten_bang_cap }}</td> 
+
+                            <td class="text-end fw-semibold">{{ $bangCap->giang_viens_count }}</td> 
+
+                        </tr> 
+
+                    @endforeach 
+
+                </table> 
+
+            </div> 
+
+        </div> 
 
     </div> 
 
-@endsection 
+@endsection
