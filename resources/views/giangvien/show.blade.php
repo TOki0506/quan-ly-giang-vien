@@ -8,7 +8,7 @@
 
 @section('content') 
 
-    <a href="{{ route('giangvien.index') }}" class="text-decoration-none text-secondary"> 
+    <a href="{{ route('giang-vien.index') }}" class="text-decoration-none text-secondary"> 
 
         <i class="bi bi-arrow-left"></i> Danh sách giảng viên 
 

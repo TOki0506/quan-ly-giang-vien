@@ -16,7 +16,7 @@
 
     <div class="card-box" style="max-width: 760px"> 
 
-        <form action="{{ route('giangvien.store') }}" method="POST"> 
+        <form action="{{ route('giang-vien.store') }}" method="POST"> 
 
             @csrf 
 
@@ -152,7 +152,7 @@
 
             <div class="d-flex justify-content-end gap-2 mt-4"> 
 
-                <a href="{{ route('giangvien.index') }}" class="btn btn-outline-secondary">Hủy</a> 
+                <a href="{{ route('giang-vien.index') }}" class="btn btn-outline-secondary">Hủy</a> 
 
                 <button type="submit" class="btn btn-hactech">Thêm mới</button> 
 

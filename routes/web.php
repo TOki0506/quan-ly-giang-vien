@@ -9,4 +9,5 @@ Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('gioi-thieu', [PageController::class, 'about'])->name('about');
 
 Route::resource('giang-vien', GiangVienController::class)
-    ->parameters(['giang-vien' => 'giang_vien']);
+    ->parameters(['giang-vien' => 'giang_vien'])
+    ->names('giang-vien');

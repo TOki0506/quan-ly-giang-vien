@@ -84,7 +84,7 @@ class GiangVienController extends Controller
 
   
 
-        return redirect()->route('giangvien.index'); 
+        return redirect()->route('giang-vien.index'); 
 
     } 
 
