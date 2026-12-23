@@ -18,7 +18,7 @@
 
         </div> 
 
-        <a href="{{ route('giang-vien.create') }}" class="btn btn-hactech"> 
+        <a href="{{ route('giangvien.create') }}" class="btn btn-hactech"> 
 
             <i class="bi bi-plus-lg"></i> Thêm giảng viên 
 
@@ -88,7 +88,7 @@
 
                             <td class="text-center text-nowrap"> 
 
-                                <a href="{{ route('giang-vien.show', $giangVien) }}" class="action-icon text-secondary" title="Xem"> 
+                                <a href="{{ route('giangvien.show', $giangVien) }}" class="action-icon text-secondary" title="Xem"> 
 
                                     <i class="bi bi-eye"></i> 
 
