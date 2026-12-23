@@ -1,161 +1,68 @@
-<?php 
+<?php
+namespace App\Http\Controllers;
 
-  
+use App\Models\Requests\StoreGiangVienRequest;
+use App\Models\BangCap;
+use App\Models\DonVi;
+use App\Models\GiangVien;
+use Illuminate\Http\Request;
 
-namespace App\Http\Controllers; 
-
-  
-
-use App\Models\BangCap; 
-
-use App\Models\DonVi; 
-
-use App\Models\GiangVien; 
-
-use Illuminate\Http\Request; 
-
-  
-
-class GiangVienController extends Controller 
-
-{ 
-
-    /** 
-
-     * Hiển thị danh sách giảng viên, 10 người mỗi trang 
-
-     */ 
-
-    public function index() 
-
-    { 
-
-        $giangViens = GiangVien::with(['donVi.parent', 'bangCap'])->orderBy('ma_gv')->paginate(10); 
-
-  
-
-        return view('giangvien.index', compact('giangViens')); 
-
-    } 
-
-  
-
-    /** 
-
-     * Hiển thị form thêm giảng viên 
-
-     */ 
-
-    public function create() 
-
-    { 
-
-        // Lấy các khoa (đơn vị gốc) kèm các tổ con để hiển thị trong ô chọn đơn vị 
-
-        $khoas = DonVi::with('children')->whereNull('parent_id')->get(); 
-
-        $bangCaps = BangCap::all(); 
-
-  
-
-        return view('giangvien.create', compact('khoas', 'bangCaps')); 
-
-    } 
-
-  
-
-    /** 
-
-     * Lưu giảng viên mới (tạm thời chưa kiểm tra dữ liệu) 
-
-     */ 
-
-    public function store(Request $request) 
-
-    { 
-
-        $data = $request->only(['ho_ten', 'email', 'so_dien_thoai', 'donvi_id', 'bangcap_id']); 
-
+class GiangVienConreoller extends Controller
+{
+     public function index()
+     {
+        $giangViens = GiangVien::with(['donVi.parent', 'bangCap'])->orderBy('ma_gv')->paginate(10);
+        return view('giangvien.index', compact('giangViens'));
+     } 
+    /**
+     * hien thi form them moi giang vien
+     */
+    public function create()
+    {
+        $khoa = DonVi::with('children')->WhereNull('parent_id')->get();
+        $bangCap = BangCap::all();
+        return view('giangvien.create', compact('khoa', 'bangCap'));
+    }
+    /**
+     * luu thong tin giang vien moi 
+     */
+    public function store(StoreGiangVienRequest $request)
+    {
+        $data = $request->validated();
         $data['ma_gv'] = GiangVien::taoMaMoi(); 
+        $giangVien = GiangVien::create($data);
+        return redirect()->route('giangvien.index')->with('success', 'Thêm giảng viên thành công.' . $giangVien->ho_ten . '(ma '. $giangVien->ma_gv . ').');
+    }
+    /**
+     * hien thi thong tin chi tiet cua giang vien
+     */
+    public function show(GiangVien $giangvien)
+    {
+        $giangvien = $giangvien->load(['donVi.parent', 'bangCap']);
+        return view('giangvien.show', compact('giangvien'));
+    }
 
-  
+    /**
+     * hien thi form chinh sua thong tin giang vien
+     */
+    public function edit(GiangVien $giangvien)
+    {
+        //
+    }
 
-        GiangVien::create($data); 
+    /**
+     * cap nhat thong tin giang vien
+     */
+    public function update(Request $request, string $id)
+    {
+        //
+    }
 
-  
-
-        return redirect()->route('giang-vien.index'); 
-
-    } 
-
-  
-
-    /** 
-
-     * Hiển thị hồ sơ giảng viên 
-
-     * Route model binding: Laravel tự tìm GiangVien theo {giangvien} trên URL, không có thì trả về 404 
-
-     */ 
-
-    public function show(GiangVien $giangvien) 
-
-    { 
-
-        $giangVien = $giangvien->load(['donVi.parent', 'bangCap']); 
-
-  
-
-        return view('giangvien.show', compact('giangVien')); 
-
-    } 
-
-  
-
-    /** 
-
-     * Show the form for editing the specified resource. 
-
-     */ 
-
-    public function edit(string $id) 
-
-    { 
-
-        // 
-
-    } 
-
-  
-
-    /** 
-
-     * Update the specified resource in storage. 
-
-     */ 
-
-    public function update(Request $request, string $id) 
-
-    { 
-
-        // 
-
-    } 
-
-  
-
-    /** 
-
-     * Remove the specified resource from storage. 
-
-     */ 
-
-    public function destroy(string $id) 
-
-    { 
-
-        // 
-
-    } 
-
+    /**
+     * xoa thong tin giang vien
+     */
+    public function destroy(string $id)
+    {
+        //
+    }
 }
