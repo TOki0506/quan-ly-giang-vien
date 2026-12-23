@@ -7,7 +7,7 @@ use App\Models\DonVi;
 use App\Models\GiangVien;
 use Illuminate\Http\Request;
 
-class GiangVienConreoller extends Controller
+class GiangVienController extends Controller
 {
      public function index()
      {
